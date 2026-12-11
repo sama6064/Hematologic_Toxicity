@@ -1,0 +1,7 @@
+,0
+family,RandomForestClassifier
+model__min_samples_leaf,20
+inner CV AUC,0.74
+Youden threshold,0.47
+tier cut low,0.403
+tier cut high,0.526

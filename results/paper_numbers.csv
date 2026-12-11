@@ -1,0 +1,117 @@
+paper section,item,value
+Results A,Patients in the dataset,443
+Results A,Excluded: event on or before day 28,77
+Results A,At risk at day 28,366
+Results A,Events after day 28,134
+Results A,At risk with no AE report after day 28,24
+Results B,Arm only AUC,0.683
+Results B,Rule AUC,0.656
+Results B,Rule sensitivity,0.515
+Results B,Rule specificity,0.797
+Results B,Picks: random forest,7
+Results B,Picks: L1 LR,6
+Results B,Picks: L2 LR,2
+Results B,Primary AUC,0.737
+Results B,Primary AUC SD over seeds,0.002
+Results B,Primary PR-AUC,0.608
+Results B,Event rate,0.366
+Results B,Primary AUC (CI),0.737 (0.684-0.787)
+Results B,Primary Sensitivity (CI),0.697 (0.627-0.767)
+Results B,Primary Specificity (CI),0.645 (0.593-0.700)
+Results B,Primary PPV (CI),0.532 (0.465-0.602)
+Results B,Primary NPV (CI),0.787 (0.735-0.839)
+Results C,Random forest vs L2 LR,"dAUC 0.017 (-0.003 to 0.036), p=0.10"
+Results C,Family chosen in folds vs L2 LR,"dAUC 0.016 (-0.002 to 0.032), p=0.09"
+Results C,Stacking vs L2 LR,"dAUC 0.001 (-0.017 to 0.019), p=0.90"
+Results C,L1 LR vs L2 LR,"dAUC 0.012 (-0.008 to 0.032), p=0.25"
+Results C,Random forest vs L1 LR,"dAUC 0.005 (-0.013 to 0.022), p=0.66"
+Results D,Primary vs Arm only,"comparator AUC 0.683; dAUC 0.054 (0.017 to 0.090), p=0.00"
+Results D,Primary vs Rule,"comparator AUC 0.656; dAUC 0.081 (0.035 to 0.122), p=0.00"
+Results D,Primary vs Arm + early cytopenia grades (LR),"comparator AUC 0.724; dAUC 0.013 (-0.009 to 0.036), p=0.22"
+Results D,Primary vs Three-variable score,"comparator AUC 0.722; dAUC 0.015 (-0.008 to 0.038), p=0.23"
+Table II,Three-variable E/O,0.997
+Table II,Three-variable calibration slope,1.762
+Results F,L2 LR calibration slope,1.527
+Table II,OR carbo,3.23 (1.98 to 5.26)
+Table II,coefficient carbo,1.173
+Table II,OR e_max_neutropenia_h,1.74 (1.21 to 2.67)
+Table II,coefficient e_max_neutropenia_h,0.552
+Table II,OR e_max_thrombocytopenia_h,1.88 (1.04 to 4.19)
+Table II,coefficient e_max_thrombocytopenia_h,0.633
+Table II,intercept,-1.461
+Results D,Raw slope,1.399
+Results D,Raw CITL,-0.546
+Results D,Raw EO,1.33
+Results D,Raw Brier,0.211
+Results D,Raw AUC,0.737
+Results D,Platt slope,1.062
+Results D,Platt CITL,-0.014
+Results D,Platt EO,1.007
+Results D,Platt Brier,0.194
+Results D,Platt AUC,0.736
+Results D,Tier event rate 1 low,0.166
+Results D,Tier event rate 2 intermediate,0.345
+Results D,Tier event rate 3 high,0.596
+Fig. 2a,"carboplatin=no, 1 low: event rate / mean patients",0.164 / 129.7
+Fig. 2a,"carboplatin=no, 2 intermediate: event rate / mean patients",0.298 / 67.0
+Fig. 2a,"carboplatin=no, 3 high: event rate / mean patients",0.311 / 9.3
+Fig. 2a,"carboplatin=yes, 1 low: event rate / mean patients",0.500 / 1.0
+Fig. 2a,"carboplatin=yes, 2 intermediate: event rate / mean patients",0.415 / 45.0
+Fig. 2a,"carboplatin=yes, 3 high: event rate / mean patients",0.621 / 114.3
+Results D,DCA: model highest from threshold,0.11
+Results D,DCA: largest gain over all alternatives (0.12-0.34),0.017
+Results D,DCA: below carboplatin arms between,0.35 and 0.47
+Results D,DCA: largest shortfall vs carboplatin arms,0.019
+Results D,DCA: highest model net benefit from 0.48,0.073
+Results E,Final model,"RandomForestClassifier, model__min_samples_leaf=20"
+Results E,Final model inner CV AUC,0.74
+Results E,Final Youden threshold,0.47
+Results E,Final tier cut-points,0.403 and 0.526
+Results E,Top 5 inputs,"factora, e_max_neutropenia_h, e_max_neutropenia, indrx_4.0, e_count_g2"
+Results F,Features to day 21,AUC 0.735; dAUC -0.001 (-0.008 to 0.006)
+Results F,Features to day 14,AUC 0.732; dAUC -0.005 (-0.017 to 0.008)
+Results F,Event after day 28 (main),"n=366, events=134, AUC 0.737"
+Results F,Fixed window: events on days 29-140,"n=366, events=133, AUC 0.725"
+Results F,Completed treatment (end code 18),"n=290, events=111, AUC 0.704"
+Results F,AE report after day 56,"n=332, events=134, AUC 0.741"
+Results F,Encoded parameters,61
+Results F,Events per parameter,2.197
+Results F,Riley required n / events at observed C,3187 / 1167
+Table III,heme: n / events,366 / 134
+Table III,heme: baseline / + early AEs,0.674 / 0.737
+Table III,heme: gain (CI),+0.063 (0.030 to 0.096)
+Table III,any: n / events,310 / 178
+Table III,any: baseline / + early AEs,0.666 / 0.683
+Table III,any: gain (CI),+0.017 (-0.016 to 0.051)
+Table III,Neutropenia: n / events,372 / 120
+Table III,Neutropenia: baseline / + early AEs,0.600 / 0.697
+Table III,Neutropenia: gain (CI),+0.097 (0.046 to 0.149)
+Table III,Leukopenia: n / events,430 / 56
+Table III,Leukopenia: baseline / + early AEs,0.488 / 0.609
+Table III,Leukopenia: gain (CI),+0.122 (0.049 to 0.198)
+Table III,Thrombocytopenia: n / events,436 / 52
+Table III,Thrombocytopenia: baseline / + early AEs,0.689 / 0.734
+Table III,Thrombocytopenia: gain (CI),+0.045 (-0.018 to 0.104)
+Table III,Febrile neutropenia: n / events,441 / 56
+Table III,Febrile neutropenia: baseline / + early AEs,0.543 / 0.532
+Table III,Febrile neutropenia: gain (CI),-0.011 (-0.042 to 0.021)
+Table III,Infection: n / events,435 / 77
+Table III,Infection: baseline / + early AEs,0.574 / 0.552
+Table III,Infection: gain (CI),-0.023 (-0.071 to 0.030)
+Table III,Fatigue: n / events,437 / 51
+Table III,Fatigue: baseline / + early AEs,0.551 / 0.547
+Table III,Fatigue: gain (CI),-0.004 (-0.091 to 0.079)
+Table III,Gastrointestinal: n / events,437 / 43
+Table III,Gastrointestinal: baseline / + early AEs,0.504 / 0.511
+Table III,Gastrointestinal: gain (CI),+0.007 (-0.064 to 0.081)
+Results H,Carboplatin = no (n=206),"AUC 0.590, sensitivity 0.159, specificity 0.889"
+Results H,Carboplatin = yes (n=160),"AUC 0.676, sensitivity 0.867, specificity 0.214"
+Results H,Arm = 1 (n=102),"AUC 0.669, sensitivity 0.200, specificity 0.890"
+Results H,Arm = 2 (n=104),"AUC 0.507, sensitivity 0.125, specificity 0.887"
+Results H,Arm = 3 (n=77),"AUC 0.700, sensitivity 0.811, specificity 0.300"
+Results H,Arm = 4 (n=83),"AUC 0.607, sensitivity 0.906, specificity 0.100"
+Results H,Race (WHITE) = 1 (n=265),"AUC 0.730, sensitivity 0.628, specificity 0.655"
+Results H,Race (WHITE) = 2 (n=101),"AUC 0.756, sensitivity 0.650, specificity 0.770"
+Results H,Stage stratum = 1 (n=247),"AUC 0.710, sensitivity 0.652, specificity 0.684"
+Results H,Stage stratum = 2 (n=119),"AUC 0.783, sensitivity 0.600, specificity 0.689"
+Discussion A,Permutation importance order,"factora, indrx, e_max_pain, e_count_g2, e_first_day"
